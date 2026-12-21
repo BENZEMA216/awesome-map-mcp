@@ -200,6 +200,7 @@
 | [xiaohongmao-yamiyami/hy-app](https://github.com/xiaohongmao-yamiyami/hy-app) _候选_ | android app | AMap/Gaode | `android`, `travel-planning`, `amap-mcp` | Android app for a one-stop AI travel planner based on Gaode MCP. |
 | [xiaohongmao-yamiyami/hy-back-H5](https://github.com/xiaohongmao-yamiyami/hy-back-H5) _候选_ | travel backend | AMap/Gaode | `backend`, `travel-planning`, `amap-mcp` | Backend for a one-stop AI travel assistant based on Gaode MCP. |
 | [xiaohongmao-yamiyami/hy-front-h5](https://github.com/xiaohongmao-yamiyami/hy-front-h5) _候选_ | travel frontend | AMap/Gaode | `h5`, `travel-planning`, `amap-mcp` | Frontend for a one-stop AI travel assistant based on Gaode MCP. |
+| [ReMynd](https://github.com/move37-com/remynd-mcp) | Productivity | - | - | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 <a id="examples"></a>
 ## 示例、Demo 和低信号候选
